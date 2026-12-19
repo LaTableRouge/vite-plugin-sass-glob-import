@@ -10,7 +10,7 @@ import { PluginOptions, TransformResult } from './types';
 
 export default function sassGlobImports(options: PluginOptions = {}): Plugin {
   // Regular expressions to match against
-  const FILE_REGEX = /\.s[c|a]ss(\?direct)?$/;
+  const FILE_REGEX = /\.s[ca]ss(\?direct)?$/;
 	const IMPORT_REGEX = /^([ \t]*(?:\/\*.*\*\/)?)@(import|use|include)\s+(meta\.load-css\()?["']([^"']+\*[^"']*(?:\.scss|\.sass)?)["']\)?;?([ \t]*(?:\/[/*].*)?)$/gm;
 
   // Path to the directory of the file being processed
