@@ -13,12 +13,12 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
         with:
-          node-version: 22.0.0
+          node-version: 24
 
-      - run: npm ci
+      - run: npm ci --ignore-scripts --legacy-peer-deps
       - run: npm test
 
       - name: Zip release
