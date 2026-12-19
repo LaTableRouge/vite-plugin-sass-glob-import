@@ -5,7 +5,7 @@ import c from "ansi-colors";
 import { globSync } from "glob";
 import { minimatch } from "minimatch";
 function sassGlobImports(options = {}) {
-  const FILE_REGEX = /\.s[c|a]ss(\?direct)?$/;
+  const FILE_REGEX = /\.s[ca]ss(\?direct)?$/;
   const IMPORT_REGEX = /^([ \t]*(?:\/\*.*\*\/)?)@(import|use|include)\s+(meta\.load-css\()?["']([^"']+\*[^"']*(?:\.scss|\.sass)?)["']\)?;?([ \t]*(?:\/[/*].*)?)$/gm;
   let filePath = "";
   let fileName = "";

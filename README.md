@@ -8,6 +8,10 @@
 
 `vite-plugin-sass-glob-import` is a Vite plugin that allows you to use glob patterns in your Sass or SCSS files. This simplifies the process of importing multiple files, making your stylesheets more modular and easier to maintain.
 
+## Compatibility
+
+Vite 5, 6, 7, 8 and 9 — Node.js `^20.19.0 || >=22.12.0`.
+
 ## Install
 
 ```shell
@@ -22,7 +26,7 @@ Add the plugin to your Vite configuration file. You can customize the namespace 
 // In vite.config.js
 
 import {defineConfig} from "vite";
-import sassGlobImports from "vite-plugin-sass-glob-import";
+import sassGlobImports from "@mlnop/vite-plugin-sass-glob-import";
 
 export default defineConfig({
   plugins: [
@@ -37,7 +41,7 @@ export default defineConfig({
 // In vite.config.js
 
 import {defineConfig} from "vite";
-import sassGlobImports from "vite-plugin-sass-glob-import";
+import sassGlobImports from "@mlnop/vite-plugin-sass-glob-import";
 
 export default defineConfig({
   plugins: [
@@ -54,7 +58,7 @@ export default defineConfig({
 // In vite.config.js
 
 import {defineConfig} from "vite";
-import sassGlobImports from "vite-plugin-sass-glob-import";
+import sassGlobImports from "@mlnop/vite-plugin-sass-glob-import";
 
 export default defineConfig({
   plugins: [
